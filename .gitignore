@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.*
+
+# Database dumps / local data
+*.sql
+DATABASE FILE/
+Restro/DATABASE FILE/
+
+# Cache / temp
+*.cache
+*.tmp
